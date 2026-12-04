@@ -8,6 +8,8 @@
 
 O CRM de quem vive de aquisição: cadastra o lead, arrasta pelo funil até a venda e acompanha a comissão do mês. 💸
 
+### 🌐 [Abrir o CRM no ar →](https://eduard0-dev.github.io/CrivoCRM/)
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -95,13 +97,13 @@ CrivoCRM/
 
 ## 🚀 Como rodar
 
-Não precisa instalar nada! 🎉
+Não precisa instalar nada! 🎉 Use direto pelo [link do site](https://eduard0-dev.github.io/CrivoCRM/) ou baixe o código:
 
 ```bash
 git clone https://github.com/Eduard0-dev/CrivoCRM.git
 ```
 
-Abra o `index.html` no navegador e comece a cadastrar. Os dados ficam salvos no próprio navegador (`localStorage`). ✅
+Ou abra o `index.html` no navegador e comece a cadastrar. Os dados ficam salvos no próprio navegador (`localStorage`). ✅
 
 ---
 
